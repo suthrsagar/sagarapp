@@ -1,0 +1,1 @@
+export const Base_url = "http://10.193.72.196:5000";

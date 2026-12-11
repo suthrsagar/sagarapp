@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.gradle/
+build/
+android/local.properties
+ios/Pods/
+*.jks
+*.log
